@@ -1,0 +1,250 @@
+{
+ "device": "NVIDIA GeForce RTX 2080 SUPER",
+ "verify": [
+  {
+   "name": "L24_loop8_2st",
+   "entries": [
+    {
+     "func": "des1_opt",
+     "found_planted": true,
+     "hits": [
+      [
+       5133596,
+       24
+      ],
+      [
+       7110848,
+       16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L24_loop8_b4",
+   "entries": [
+    {
+     "func": "des1_slab_0000",
+     "found_planted": true,
+     "hits": [
+      [
+       12352013,
+       4
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0001",
+     "found_planted": true,
+     "hits": [
+      [
+       11507840,
+       25
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0002",
+     "found_planted": true,
+     "hits": [
+      [
+       613139,
+       12
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0003",
+     "found_planted": true,
+     "hits": [
+      [
+       7792799,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b4",
+   "entries": [
+    {
+     "func": "des1_slab_0000",
+     "found_planted": true,
+     "hits": [
+      [
+       207073,
+       6
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0001",
+     "found_planted": true,
+     "hits": [
+      [
+       14719407,
+       15
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0002",
+     "found_planted": true,
+     "hits": [
+      [
+       14062519,
+       10
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0003",
+     "found_planted": true,
+     "hits": [
+      [
+       2288553,
+       28
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "bench": [
+  {
+   "name": "L24_loop8_2st",
+   "L": 24,
+   "n_entries": 1,
+   "eff_hot": 2492.496,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 128,
+     "med_ms": 9.16615012101829,
+     "med_gdes": 58.57103635788562,
+     "sust_gdes": 67.88917723995436,
+     "n_banks": 636,
+     "t_sust": 5.029518899973482
+    },
+    {
+     "block": 256,
+     "med_ms": 7.502950029447675,
+     "med_gdes": 71.55464315940824,
+     "sust_gdes": 72.40257679626467,
+     "n_banks": 676,
+     "t_sust": 5.012594199972227
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 72.40257679626467,
+   "turnover": {
+    "serial_phase_ms": [
+     0.23859995417296886,
+     0.11879997327923775,
+     7.539399899542332,
+     0.0942000187933445
+    ],
+    "serial_gdes": 67.1844477988557,
+    "pipelined_gdes": 67.8739161257224
+   }
+  },
+  {
+   "name": "L24_loop8_b4",
+   "L": 24,
+   "n_entries": 4,
+   "eff_hot": 2512.75,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2494,
+    "tails": [
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 128,
+     "med_ms": 31.59745002631098,
+     "med_gdes": 67.96382765735225,
+     "sust_gdes": 67.8562850759295,
+     "n_banks": 160,
+     "t_sust": 5.063604400027543
+    },
+    {
+     "block": 256,
+     "med_ms": 29.997950070537627,
+     "med_gdes": 71.58767992314058,
+     "sust_gdes": 72.02176952757863,
+     "n_banks": 168,
+     "t_sust": 5.0092805998865515
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 72.02176952757863,
+   "turnover": {
+    "serial_phase_ms": [
+     0.28609996661543846,
+     0.3124999348074198,
+     29.774999944493175,
+     0.170599902048707
+    ],
+    "serial_gdes": 70.30741239645978,
+    "pipelined_gdes": 70.23067607240411
+   }
+  },
+  {
+   "name": "L24_loop8_2st_b4",
+   "L": 24,
+   "n_entries": 4,
+   "eff_hot": 2492.496,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 128,
+     "med_ms": 31.718550017103553,
+     "med_gdes": 67.70434483423786,
+     "sust_gdes": 67.90676987385326,
+     "n_banks": 160,
+     "t_sust": 5.059839899884537
+    },
+    {
+     "block": 256,
+     "med_ms": 29.729749890975654,
+     "med_gdes": 72.23349190205802,
+     "sust_gdes": 72.52255407497834,
+     "n_banks": 172,
+     "t_sust": 5.093135399976745
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 72.52255407497834,
+   "turnover": {
+    "serial_phase_ms": [
+     0.2747999969869852,
+     0.3035999834537506,
+     29.57709995098412,
+     0.15520001761615276
+    ],
+    "serial_gdes": 70.84902861400084,
+    "pipelined_gdes": 70.56792740026457
+   }
+  }
+ ]
+}

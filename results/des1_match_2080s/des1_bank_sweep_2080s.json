@@ -1,0 +1,551 @@
+{
+ "device": "NVIDIA GeForce RTX 2080 SUPER",
+ "verify": [
+  {
+   "name": "L23_loop8_2st_b8",
+   "entries": [
+    {
+     "func": "des1_slab_0000",
+     "found_planted": true,
+     "hits": [
+      [
+       3229529,
+       6
+      ],
+      [
+       6369548,
+       26
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0001",
+     "found_planted": true,
+     "hits": [
+      [
+       5690770,
+       23
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0002",
+     "found_planted": true,
+     "hits": [
+      [
+       4393835,
+       16
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0003",
+     "found_planted": true,
+     "hits": [
+      [
+       6421408,
+       8
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0004",
+     "found_planted": true,
+     "hits": [
+      [
+       2807129,
+       6
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0005",
+     "found_planted": true,
+     "hits": [
+      [
+       5124256,
+       4
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0006",
+     "found_planted": true,
+     "hits": [
+      [
+       455092,
+       8
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0007",
+     "found_planted": true,
+     "hits": [
+      [
+       5103077,
+       16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b8",
+   "entries": [
+    {
+     "func": "des1_slab_0000",
+     "found_planted": true,
+     "hits": [
+      [
+       6356006,
+       19
+      ],
+      [
+       8900908,
+       0
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0001",
+     "found_planted": true,
+     "hits": [
+      [
+       1650577,
+       20
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0002",
+     "found_planted": true,
+     "hits": [
+      [
+       6261758,
+       26
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0003",
+     "found_planted": true,
+     "hits": [
+      [
+       3007243,
+       10
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0004",
+     "found_planted": true,
+     "hits": [
+      [
+       1899281,
+       7
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0005",
+     "found_planted": true,
+     "hits": [
+      [
+       16740038,
+       30
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0006",
+     "found_planted": true,
+     "hits": [
+      [
+       10227526,
+       0
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0007",
+     "found_planted": true,
+     "hits": [
+      [
+       4687556,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b16",
+   "entries": [
+    {
+     "func": "des1_slab_0000",
+     "found_planted": true,
+     "hits": [
+      [
+       12415135,
+       20
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0001",
+     "found_planted": true,
+     "hits": [
+      [
+       7644749,
+       30
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0002",
+     "found_planted": true,
+     "hits": [
+      [
+       13186772,
+       17
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0003",
+     "found_planted": true,
+     "hits": [
+      [
+       13217267,
+       16
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0004",
+     "found_planted": true,
+     "hits": [
+      [
+       2541,
+       4
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0005",
+     "found_planted": true,
+     "hits": [
+      [
+       11330732,
+       21
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0006",
+     "found_planted": true,
+     "hits": [
+      [
+       10535157,
+       6
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0007",
+     "found_planted": true,
+     "hits": [
+      [
+       12845857,
+       20
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0008",
+     "found_planted": true,
+     "hits": [
+      [
+       5739212,
+       7
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0009",
+     "found_planted": true,
+     "hits": [
+      [
+       9725150,
+       24
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0010",
+     "found_planted": true,
+     "hits": [
+      [
+       11671979,
+       0
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0011",
+     "found_planted": true,
+     "hits": [
+      [
+       11639688,
+       8
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0012",
+     "found_planted": true,
+     "hits": [
+      [
+       9573824,
+       31
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0013",
+     "found_planted": true,
+     "hits": [
+      [
+       5918949,
+       26
+      ],
+      [
+       10917716,
+       0
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0014",
+     "found_planted": true,
+     "hits": [
+      [
+       1662983,
+       14
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0015",
+     "found_planted": true,
+     "hits": [
+      [
+       14368526,
+       26
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L25_loop8_2st_b4",
+   "entries": [
+    {
+     "func": "des1_slab_0000",
+     "found_planted": true,
+     "hits": [
+      [
+       13571888,
+       21
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0001",
+     "found_planted": true,
+     "hits": [
+      [
+       11082851,
+       19
+      ],
+      [
+       19819786,
+       18
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0002",
+     "found_planted": true,
+     "hits": [
+      [
+       15504172,
+       24
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0003",
+     "found_planted": true,
+     "hits": [
+      [
+       6866074,
+       29
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "bench": [
+  {
+   "name": "L23_loop8_2st_b8",
+   "L": 23,
+   "n_entries": 8,
+   "eff_hot": 2494.746,
+   "gcounts": {
+    "pre": 144,
+    "outer": 0,
+    "body": 2471,
+    "tails": [
+     26,
+     114
+    ]
+   },
+   "per_block": [
+    {
+     "block": 256,
+     "med_ms": 29.018100001849234,
+     "med_gdes": 74.00497096168073,
+     "sust_gdes": 73.82900571928879,
+     "n_banks": 172,
+     "t_sust": 5.003009099978954
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 73.82900571928879,
+   "turnover": {
+    "serial_phase_ms": [
+     0.06660004146397114,
+     0.2607000060379505,
+     29.115899931639433,
+     0.05330005660653114
+    ],
+    "serial_gdes": 72.80469362118849,
+    "pipelined_gdes": 72.58554956931721
+   }
+  },
+  {
+   "name": "L24_loop8_2st_b8",
+   "L": 24,
+   "n_entries": 8,
+   "eff_hot": 2492.496,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 256,
+     "med_ms": 57.68214992713183,
+     "med_gdes": 74.45920967622924,
+     "sust_gdes": 74.2237581453504,
+     "n_banks": 88,
+     "t_sust": 5.092131299898028
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 74.2237581453504,
+   "turnover": {
+    "serial_phase_ms": [
+     0.08070003241300583,
+     0.2701000776141882,
+     58.06089984253049,
+     0.05530007183551788
+    ],
+    "serial_gdes": 73.45968314105535,
+    "pipelined_gdes": 73.40493529796969
+   }
+  },
+  {
+   "name": "L24_loop8_2st_b16",
+   "L": 24,
+   "n_entries": 16,
+   "eff_hot": 2492.496,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 256,
+     "med_ms": 116.18274997454137,
+     "med_gdes": 73.93468130064296,
+     "sust_gdes": 73.88264444262516,
+     "n_banks": 44,
+     "t_sust": 5.115641500102356
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 73.88264444262516,
+   "turnover": {
+    "serial_phase_ms": [
+     0.3027999773621559,
+     0.5338999908417463,
+     116.09450005926192,
+     0.16619986854493618
+    ],
+    "serial_gdes": 73.35717615957618,
+    "pipelined_gdes": 73.09105466990104
+   }
+  },
+  {
+   "name": "L25_loop8_2st_b4",
+   "L": 25,
+   "n_entries": 4,
+   "eff_hot": 2509.592,
+   "gcounts": {
+    "pre": 157,
+    "outer": 0,
+    "body": 2484,
+    "tails": [
+     27,
+     118
+    ]
+   },
+   "per_block": [
+    {
+     "block": 256,
+     "med_ms": 58.94084996543825,
+     "med_gdes": 72.86911027782064,
+     "sust_gdes": 72.4661631487344,
+     "n_banks": 88,
+     "t_sust": 5.2156358999200165
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 72.4661631487344,
+   "turnover": {
+    "serial_phase_ms": [
+     0.05470006726682186,
+     0.1395998988300562,
+     59.31430007331073,
+     0.03220001235604286
+    ],
+    "serial_gdes": 72.13486033553524,
+    "pipelined_gdes": 72.0813832032418
+   }
+  }
+ ]
+}

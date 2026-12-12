@@ -1,0 +1,257 @@
+{
+ "device": "NVIDIA GeForce RTX 2080 SUPER",
+ "verify": [
+  {
+   "name": "L24_case0",
+   "L": 24,
+   "base": 25432092013386330,
+   "target_r15": 667336411,
+   "planted": [
+    785378,
+    27
+   ],
+   "found_planted": true,
+   "total_r15_hits": 1,
+   "hits": [
+    [
+     785378,
+     27
+    ]
+   ],
+   "fresh_match": true,
+   "rt_match": true
+  },
+  {
+   "name": "L24_case1",
+   "L": 24,
+   "base": 32115432940224161,
+   "target_r15": 2052748571,
+   "planted": [
+    9915957,
+    10
+   ],
+   "found_planted": true,
+   "total_r15_hits": 1,
+   "hits": [
+    [
+     9915957,
+     10
+    ]
+   ],
+   "fresh_match": true,
+   "rt_match": true
+  },
+  {
+   "name": "L24_case2",
+   "L": 24,
+   "base": 59906432636807588,
+   "target_r15": 258029600,
+   "planted": [
+    1514785,
+    25
+   ],
+   "found_planted": true,
+   "total_r15_hits": 1,
+   "hits": [
+    [
+     1514785,
+     25
+    ]
+   ],
+   "fresh_match": null,
+   "rt_match": true
+  },
+  {
+   "name": "L20_case0",
+   "L": 20,
+   "base": 25432092013386330,
+   "target_r15": 1171274560,
+   "planted": [
+    642352,
+    10
+   ],
+   "found_planted": true,
+   "total_r15_hits": 1,
+   "hits": [
+    [
+     642352,
+     10
+    ]
+   ],
+   "fresh_match": true,
+   "rt_match": null
+  },
+  {
+   "name": "L20_case1",
+   "L": 20,
+   "base": 32115432940224161,
+   "target_r15": 667502725,
+   "planted": [
+    407540,
+    1
+   ],
+   "found_planted": true,
+   "total_r15_hits": 1,
+   "hits": [
+    [
+     407540,
+     1
+    ]
+   ],
+   "fresh_match": true,
+   "rt_match": null
+  },
+  {
+   "name": "L20_case2",
+   "L": 20,
+   "base": 43342122974987713,
+   "target_r15": 3914920194,
+   "planted": [
+    164510,
+    30
+   ],
+   "found_planted": true,
+   "total_r15_hits": 1,
+   "hits": [
+    [
+     164510,
+     30
+    ]
+   ],
+   "fresh_match": null,
+   "rt_match": null
+  }
+ ],
+ "bench": [
+  {
+   "name": "des1_rt_L24",
+   "L": 24,
+   "is_rt": true,
+   "per_block": [
+    {
+     "gws": 16777216,
+     "block": 64,
+     "med_ms": 11.556199984624982,
+     "peak_gdes": 52.18723086640128,
+     "med_gdes": 46.45739193803181,
+     "sust_gdes": 52.15151978771251,
+     "n_sust": 780,
+     "t_sust": 8.029666499933228
+    },
+    {
+     "gws": 16777216,
+     "block": 128,
+     "med_ms": 9.314950089901686,
+     "peak_gdes": 57.80201640028786,
+     "med_gdes": 57.63540403528522,
+     "sust_gdes": 57.90819514586158,
+     "n_sust": 864,
+     "t_sust": 8.010204199934378
+    }
+   ],
+   "best_block": 128,
+   "best_sust_gdes": 57.90819514586158,
+   "turnover": null
+  },
+  {
+   "name": "des1_patch_L24",
+   "L": 24,
+   "is_rt": false,
+   "per_block": [
+    {
+     "gws": 16777216,
+     "block": 64,
+     "med_ms": 8.20574990939349,
+     "peak_gdes": 65.86484166207146,
+     "med_gdes": 65.42618504439427,
+     "sust_gdes": 65.38091540504769,
+     "n_sust": 976,
+     "t_sust": 8.014357199892402
+    },
+    {
+     "gws": 16777216,
+     "block": 128,
+     "med_ms": 8.130849921144545,
+     "peak_gdes": 66.54324668232763,
+     "med_gdes": 66.02887978584494,
+     "sust_gdes": 65.82635061413319,
+     "n_sust": 984,
+     "t_sust": 8.025372399948537
+    },
+    {
+     "gws": 16777216,
+     "block": 256,
+     "med_ms": 7.913600071333349,
+     "peak_gdes": 67.99793860841662,
+     "med_gdes": 67.84155215838997,
+     "sust_gdes": 67.76082000804107,
+     "n_sust": 1012,
+     "t_sust": 8.018104900140315
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 67.76082000804107,
+   "turnover": {
+    "serial_phase_ms": [
+     0.11835002806037664,
+     0.06170012056827545,
+     7.902499986812472,
+     0.043599982745945454
+    ],
+    "serial_gdes": 66.06706794628782,
+    "pipelined_gdes": 65.31212741381988,
+    "pipelined_ms_per_slab": 8.220079995226115
+   }
+  },
+  {
+   "name": "des1_patch_L20",
+   "L": 20,
+   "is_rt": false,
+   "per_block": [
+    {
+     "gws": 1048576,
+     "block": 64,
+     "med_ms": 0.4958000499755144,
+     "peak_gdes": 67.82781742913816,
+     "med_gdes": 67.6773469499592,
+     "sust_gdes": 68.8368801967392,
+     "n_sust": 16416,
+     "t_sust": 8.001954099861905
+    },
+    {
+     "gws": 1048576,
+     "block": 128,
+     "med_ms": 0.4984000697731972,
+     "peak_gdes": 67.4054391419485,
+     "med_gdes": 67.32429234062776,
+     "sust_gdes": 68.88245229637958,
+     "n_sust": 16448,
+     "t_sust": 8.012248100014403
+    },
+    {
+     "gws": 1048576,
+     "block": 256,
+     "med_ms": 0.5729999393224716,
+     "peak_gdes": 62.496612301582616,
+     "med_gdes": 58.55922435118499,
+     "sust_gdes": 68.72209765916143,
+     "n_sust": 16416,
+     "t_sust": 8.015319300116971
+    }
+   ],
+   "best_block": 128,
+   "best_sust_gdes": 68.88245229637958,
+   "turnover": {
+    "serial_phase_ms": [
+     0.056050135754048824,
+     0.06595009472221136,
+     0.5403000395745039,
+     0.019900035113096237
+    ],
+    "serial_gdes": 49.18560098260354,
+    "pipelined_gdes": 51.55864708210028,
+    "pipelined_ms_per_slab": 0.6508012505946681
+   }
+  }
+ ]
+}

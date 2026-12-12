@@ -1,0 +1,1033 @@
+{
+ "device": "NVIDIA GeForce RTX 2080 SUPER",
+ "verify": [
+  {
+   "name": "L24_base",
+   "entries": [
+    {
+     "func": "des1_opt",
+     "found_planted": true,
+     "hits": [
+      [
+       11988149,
+       12
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L24_2stage",
+   "entries": [
+    {
+     "func": "des1_opt",
+     "found_planted": true,
+     "hits": [
+      [
+       7967854,
+       17
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L24_loop8",
+   "entries": [
+    {
+     "func": "des1_opt",
+     "found_planted": true,
+     "hits": [
+      [
+       6523955,
+       16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L24_loop8_r128",
+   "entries": [
+    {
+     "func": "des1_opt",
+     "found_planted": true,
+     "hits": [
+      [
+       7901859,
+       28
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L24_loop16",
+   "entries": [
+    {
+     "func": "des1_opt",
+     "found_planted": true,
+     "hits": [
+      [
+       15376444,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L24_loop16_r128",
+   "entries": [
+    {
+     "func": "des1_opt",
+     "found_planted": true,
+     "hits": [
+      [
+       11787928,
+       11
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L24_loop16_2st",
+   "entries": [
+    {
+     "func": "des1_opt",
+     "found_planted": true,
+     "hits": [
+      [
+       13159508,
+       9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L20_bank8",
+   "entries": [
+    {
+     "func": "des1_slab_0000",
+     "found_planted": true,
+     "hits": [
+      [
+       805929,
+       26
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0001",
+     "found_planted": true,
+     "hits": [
+      [
+       192411,
+       30
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0002",
+     "found_planted": true,
+     "hits": [
+      [
+       925057,
+       28
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0003",
+     "found_planted": true,
+     "hits": [
+      [
+       428364,
+       9
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0004",
+     "found_planted": true,
+     "hits": [
+      [
+       187895,
+       26
+      ],
+      [
+       831915,
+       12
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0005",
+     "found_planted": true,
+     "hits": [
+      [
+       962476,
+       25
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0006",
+     "found_planted": true,
+     "hits": [
+      [
+       37191,
+       15
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0007",
+     "found_planted": true,
+     "hits": [
+      [
+       624634,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L20_bank8_2st",
+   "entries": [
+    {
+     "func": "des1_slab_0000",
+     "found_planted": true,
+     "hits": [
+      [
+       112105,
+       16
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0001",
+     "found_planted": true,
+     "hits": [
+      [
+       431739,
+       16
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0002",
+     "found_planted": true,
+     "hits": [
+      [
+       821752,
+       10
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0003",
+     "found_planted": true,
+     "hits": [
+      [
+       990338,
+       22
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0004",
+     "found_planted": true,
+     "hits": [
+      [
+       224472,
+       26
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0005",
+     "found_planted": true,
+     "hits": [
+      [
+       161379,
+       3
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0006",
+     "found_planted": true,
+     "hits": [
+      [
+       785474,
+       25
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0007",
+     "found_planted": true,
+     "hits": [
+      [
+       902837,
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L20_loop16_bank8",
+   "entries": [
+    {
+     "func": "des1_slab_0000",
+     "found_planted": true,
+     "hits": [
+      [
+       516009,
+       7
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0001",
+     "found_planted": true,
+     "hits": [
+      [
+       390785,
+       1
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0002",
+     "found_planted": true,
+     "hits": [
+      [
+       910150,
+       25
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0003",
+     "found_planted": true,
+     "hits": [
+      [
+       577321,
+       5
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0004",
+     "found_planted": true,
+     "hits": [
+      [
+       242346,
+       8
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0005",
+     "found_planted": true,
+     "hits": [
+      [
+       378507,
+       31
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0006",
+     "found_planted": true,
+     "hits": [
+      [
+       614314,
+       2
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0007",
+     "found_planted": true,
+     "hits": [
+      [
+       808567,
+       10
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L20_loop16_r128_b8",
+   "entries": [
+    {
+     "func": "des1_slab_0000",
+     "found_planted": true,
+     "hits": [
+      [
+       72237,
+       0
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0001",
+     "found_planted": true,
+     "hits": [
+      [
+       755576,
+       27
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0002",
+     "found_planted": true,
+     "hits": [
+      [
+       971752,
+       10
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0003",
+     "found_planted": true,
+     "hits": [
+      [
+       339204,
+       14
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0004",
+     "found_planted": true,
+     "hits": [
+      [
+       251436,
+       29
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0005",
+     "found_planted": true,
+     "hits": [
+      [
+       946034,
+       24
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0006",
+     "found_planted": true,
+     "hits": [
+      [
+       276343,
+       0
+      ]
+     ]
+    },
+    {
+     "func": "des1_slab_0007",
+     "found_planted": true,
+     "hits": [
+      [
+       1037139,
+       18
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "bench": [
+  {
+   "name": "L24_base",
+   "L": 24,
+   "n_entries": 1,
+   "eff_hot": 2644.0,
+   "gcounts": {
+    "pre": 0,
+    "outer": 0,
+    "body": 2644,
+    "tails": [
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 64,
+     "med_ms": 9.512399905361235,
+     "med_gdes": 56.4390603150964,
+     "sust_gdes": 66.48354869185128,
+     "n_banks": 620,
+     "t_sust": 5.006651600124314
+    },
+    {
+     "block": 128,
+     "med_ms": 8.03964992519468,
+     "med_gdes": 66.77789667402709,
+     "sust_gdes": 67.15901403062351,
+     "n_banks": 628,
+     "t_sust": 5.0202484000474215
+    },
+    {
+     "block": 256,
+     "med_ms": 7.863449980504811,
+     "med_gdes": 68.2742197548174,
+     "sust_gdes": 68.90861470683224,
+     "n_banks": 644,
+     "t_sust": 5.017440399853513
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 68.90861470683224,
+   "turnover": {
+    "serial_phase_ms": [
+     0.21540001034736633,
+     0.10239984840154648,
+     7.819300051778555,
+     0.08459994569420815
+    ],
+    "serial_gdes": 65.29925944617513,
+    "pipelined_gdes": 64.80540965879082
+   }
+  },
+  {
+   "name": "L24_2stage",
+   "L": 24,
+   "n_entries": 1,
+   "eff_hot": 2623.746,
+   "gcounts": {
+    "pre": 0,
+    "outer": 0,
+    "body": 2618,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 64,
+     "med_ms": 8.202149998396635,
+     "med_gdes": 65.45490049620503,
+     "sust_gdes": 65.46476639802475,
+     "n_banks": 612,
+     "t_sust": 5.01895930012688
+    },
+    {
+     "block": 128,
+     "med_ms": 8.125349995680153,
+     "med_gdes": 66.07357372733823,
+     "sust_gdes": 65.85759639520592,
+     "n_banks": 616,
+     "t_sust": 5.0216300000902265
+    },
+    {
+     "block": 256,
+     "med_ms": 7.740699918940663,
+     "med_gdes": 69.35689506401538,
+     "sust_gdes": 69.27917032215764,
+     "n_banks": 648,
+     "t_sust": 5.021601000102237
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 69.27917032215764,
+   "turnover": {
+    "serial_phase_ms": [
+     0.20679994486272335,
+     0.10149995796382427,
+     7.7719001565128565,
+     0.08290004916489124
+    ],
+    "serial_gdes": 65.76801764818362,
+    "pipelined_gdes": 65.48606483916136
+   }
+  },
+  {
+   "name": "L24_loop8",
+   "L": 24,
+   "n_entries": 1,
+   "eff_hot": 2512.75,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2494,
+    "tails": [
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 64,
+     "med_ms": 8.246749988757074,
+     "med_gdes": 65.10090796155148,
+     "sust_gdes": 66.56757433131713,
+     "n_banks": 620,
+     "t_sust": 5.000331900082529
+    },
+    {
+     "block": 128,
+     "med_ms": 7.88960000500083,
+     "med_gdes": 68.04792532697525,
+     "sust_gdes": 68.08636229141102,
+     "n_banks": 636,
+     "t_sust": 5.0149529001209885
+    },
+    {
+     "block": 256,
+     "med_ms": 7.481949985958636,
+     "med_gdes": 71.75547992268658,
+     "sust_gdes": 72.49072241143797,
+     "n_banks": 676,
+     "t_sust": 5.006499100010842
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 72.49072241143797,
+   "turnover": {
+    "serial_phase_ms": [
+     0.20870007574558258,
+     0.09720004163682461,
+     7.395999971777201,
+     0.08030002936720848
+    ],
+    "serial_gdes": 68.98703500593487,
+    "pipelined_gdes": 68.10247914135977
+   }
+  },
+  {
+   "name": "L24_loop8_r128",
+   "L": 24,
+   "n_entries": 1,
+   "eff_hot": 2512.75,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2494,
+    "tails": [
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 64,
+     "med_ms": 8.509250124916434,
+     "med_gdes": 63.092623218109054,
+     "sust_gdes": 63.15214979422257,
+     "n_banks": 592,
+     "t_sust": 5.032727800076827
+    },
+    {
+     "block": 128,
+     "med_ms": 8.542399969883263,
+     "med_gdes": 62.847784450830005,
+     "sust_gdes": 63.38756173977679,
+     "n_banks": 592,
+     "t_sust": 5.014037000015378
+    },
+    {
+     "block": 256,
+     "med_ms": 8.102750056423247,
+     "med_gdes": 66.25786409077365,
+     "sust_gdes": 66.941796479423,
+     "n_banks": 624,
+     "t_sust": 5.004458599956706
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 66.941796479423,
+   "turnover": {
+    "serial_phase_ms": [
+     0.19749999046325684,
+     0.1004999503493309,
+     8.026099996641278,
+     0.08340016938745975
+    ],
+    "serial_gdes": 63.85618854326734,
+    "pipelined_gdes": 63.66501134810911
+   }
+  },
+  {
+   "name": "L24_loop16",
+   "L": 24,
+   "n_entries": 1,
+   "eff_hot": 2506.1875,
+   "gcounts": {
+    "pre": 135,
+    "outer": 15,
+    "body": 2494,
+    "tails": [
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 64,
+     "med_ms": 7.9706000396981835,
+     "med_gdes": 67.35639842998938,
+     "sust_gdes": 67.9342261276638,
+     "n_banks": 636,
+     "t_sust": 5.026183699956164
+    },
+    {
+     "block": 128,
+     "med_ms": 7.808349910192192,
+     "med_gdes": 68.75600071395695,
+     "sust_gdes": 68.64768224395162,
+     "n_banks": 640,
+     "t_sust": 5.005229200003669
+    },
+    {
+     "block": 256,
+     "med_ms": 7.455999962985516,
+     "med_gdes": 72.0052192415821,
+     "sust_gdes": 71.7291527419728,
+     "n_banks": 672,
+     "t_sust": 5.0297157999593765
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 71.7291527419728,
+   "turnover": {
+    "serial_phase_ms": [
+     0.2039000391960144,
+     0.0996000599116087,
+     7.491600001230836,
+     0.0801000278443098
+    ],
+    "serial_gdes": 68.17235159252834,
+    "pipelined_gdes": 67.87683373357468
+   }
+  },
+  {
+   "name": "L24_loop16_r128",
+   "L": 24,
+   "n_entries": 1,
+   "eff_hot": 2506.1875,
+   "gcounts": {
+    "pre": 135,
+    "outer": 15,
+    "body": 2494,
+    "tails": [
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 64,
+     "med_ms": 8.178500109352171,
+     "med_gdes": 65.64417739459151,
+     "sust_gdes": 65.2705832403572,
+     "n_banks": 608,
+     "t_sust": 5.000989699969068
+    },
+    {
+     "block": 128,
+     "med_ms": 8.186249993741512,
+     "med_gdes": 65.58203236041464,
+     "sust_gdes": 65.68816687475413,
+     "n_banks": 612,
+     "t_sust": 5.0018901999574155
+    },
+    {
+     "block": 256,
+     "med_ms": 7.8346001682803035,
+     "med_gdes": 68.5256299579412,
+     "sust_gdes": 68.3997421417589,
+     "n_banks": 640,
+     "t_sust": 5.023372499970719
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 68.3997421417589,
+   "turnover": {
+    "serial_phase_ms": [
+     0.20510004833340645,
+     0.09999983012676239,
+     7.8449000138789415,
+     0.0917001161724329
+    ],
+    "serial_gdes": 65.14079758369648,
+    "pipelined_gdes": 64.67721625605883
+   }
+  },
+  {
+   "name": "L24_loop16_2st",
+   "L": 24,
+   "n_entries": 1,
+   "eff_hot": 2485.9335,
+   "gcounts": {
+    "pre": 135,
+    "outer": 15,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "per_block": [
+    {
+     "block": 64,
+     "med_ms": 7.928749895654619,
+     "med_gdes": 67.71192420815721,
+     "sust_gdes": 68.21973823395977,
+     "n_banks": 636,
+     "t_sust": 5.005148200085387
+    },
+    {
+     "block": 128,
+     "med_ms": 7.902599987573922,
+     "med_gdes": 67.93598471948192,
+     "sust_gdes": 68.93059582344102,
+     "n_banks": 644,
+     "t_sust": 5.015840400010347
+    },
+    {
+     "block": 256,
+     "med_ms": 7.44650000706315,
+     "med_gdes": 72.0970807078181,
+     "sust_gdes": 71.74043074789715,
+     "n_banks": 672,
+     "t_sust": 5.028925099875778
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 71.74043074789715,
+   "turnover": {
+    "serial_phase_ms": [
+     0.2117000985890627,
+     0.09689992293715477,
+     7.513099815696478,
+     0.0809000339359045
+    ],
+    "serial_gdes": 67.93598572026517,
+    "pipelined_gdes": 67.67809316563
+   }
+  },
+  {
+   "name": "L20_bank8",
+   "L": 20,
+   "n_entries": 8,
+   "eff_hot": 2580.0,
+   "gcounts": {
+    "pre": 0,
+    "outer": 0,
+    "body": 2580,
+    "tails": [
+     112
+    ]
+   },
+   "per_block": [
+    {
+     "block": 64,
+     "med_ms": 3.9467000169679523,
+     "med_gdes": 68.01516579570828,
+     "sust_gdes": 68.01438325284334,
+     "n_banks": 1268,
+     "t_sust": 5.004473200067878
+    },
+    {
+     "block": 128,
+     "med_ms": 3.9129500510171056,
+     "med_gdes": 68.60181001549579,
+     "sust_gdes": 68.56969857144166,
+     "n_banks": 1280,
+     "t_sust": 5.010921600041911
+    },
+    {
+     "block": 256,
+     "med_ms": 4.025350091978908,
+     "med_gdes": 66.68623843051478,
+     "sust_gdes": 68.45098749811166,
+     "n_banks": 1276,
+     "t_sust": 5.003925500204787
+    }
+   ],
+   "best_block": 128,
+   "best_sust_gdes": 68.56969857144166,
+   "turnover": {
+    "serial_phase_ms": [
+     0.28900010511279106,
+     0.5008000880479813,
+     3.9331000298261642,
+     0.18739979714155197
+    ],
+    "serial_gdes": 54.66783188392139,
+    "pipelined_gdes": 54.774325102785355
+   }
+  },
+  {
+   "name": "L20_bank8_2st",
+   "L": 20,
+   "n_entries": 8,
+   "eff_hot": 2559.967,
+   "gcounts": {
+    "pre": 0,
+    "outer": 0,
+    "body": 2554,
+    "tails": [
+     27,
+     112
+    ]
+   },
+   "per_block": [
+    {
+     "block": 64,
+     "med_ms": 3.9255000883713365,
+     "med_gdes": 68.38248629650957,
+     "sust_gdes": 68.2104520740493,
+     "n_banks": 1272,
+     "t_sust": 5.005829600151628
+    },
+    {
+     "block": 128,
+     "med_ms": 3.9752000011503696,
+     "med_gdes": 67.52753469569289,
+     "sust_gdes": 68.33467752801866,
+     "n_banks": 1276,
+     "t_sust": 5.0124424998648465
+    },
+    {
+     "block": 256,
+     "med_ms": 3.877999959513545,
+     "med_gdes": 69.22007705066414,
+     "sust_gdes": 69.57858948207577,
+     "n_banks": 1300,
+     "t_sust": 5.015423500211909
+    }
+   ],
+   "best_block": 256,
+   "best_sust_gdes": 69.57858948207577,
+   "turnover": {
+    "serial_phase_ms": [
+     0.3440000582486391,
+     1.1314000003039837,
+     3.9629999082535505,
+     0.20340015180408955
+    ],
+    "serial_gdes": 47.57975297893456,
+    "pipelined_gdes": 52.74644623532485
+   }
+  },
+  {
+   "name": "L20_loop16_bank8",
+   "L": 20,
+   "n_entries": 8,
+   "eff_hot": 2444.5295,
+   "gcounts": {
+    "pre": 113,
+    "outer": 14,
+    "body": 2428,
+    "tails": [
+     27,
+     112
+    ]
+   },
+   "per_block": [
+    {
+     "block": 64,
+     "med_ms": 3.9720499189570546,
+     "med_gdes": 67.58108822320223,
+     "sust_gdes": 67.97065335348296,
+     "n_banks": 1268,
+     "t_sust": 5.007692900020629
+    },
+    {
+     "block": 128,
+     "med_ms": 3.976249834522605,
+     "med_gdes": 67.50970567024966,
+     "sust_gdes": 67.89782819531648,
+     "n_banks": 1268,
+     "t_sust": 5.0130640000570565
+    },
+    {
+     "block": 256,
+     "med_ms": 4.129250068217516,
+     "med_gdes": 65.00828275480933,
+     "sust_gdes": 65.61638737460751,
+     "n_banks": 1224,
+     "t_sust": 5.007361899828538
+    }
+   ],
+   "best_block": 64,
+   "best_sust_gdes": 67.97065335348296,
+   "turnover": {
+    "serial_phase_ms": [
+     0.31420006416738033,
+     0.5597001872956753,
+     4.011399811133742,
+     0.20260014571249485
+    ],
+    "serial_gdes": 52.75957566180351,
+    "pipelined_gdes": 53.79396188311464
+   }
+  },
+  {
+   "name": "L20_loop16_r128_b8",
+   "L": 20,
+   "n_entries": 8,
+   "eff_hot": 2444.5295,
+   "gcounts": {
+    "pre": 113,
+    "outer": 14,
+    "body": 2428,
+    "tails": [
+     27,
+     112
+    ]
+   },
+   "per_block": [
+    {
+     "block": 64,
+     "med_ms": 4.1455000173300505,
+     "med_gdes": 64.75345673086946,
+     "sust_gdes": 64.6879392924853,
+     "n_banks": 1208,
+     "t_sust": 5.012835999950767
+    },
+    {
+     "block": 128,
+     "med_ms": 4.178649978712201,
+     "med_gdes": 64.23975622929008,
+     "sust_gdes": 65.00065854205606,
+     "n_banks": 1212,
+     "t_sust": 5.005238100187853
+    },
+    {
+     "block": 256,
+     "med_ms": 4.2642500484362245,
+     "med_gdes": 62.950214680407875,
+     "sust_gdes": 63.397038351221035,
+     "n_banks": 1184,
+     "t_sust": 5.013287500012666
+    }
+   ],
+   "best_block": 128,
+   "best_sust_gdes": 65.00065854205606,
+   "turnover": {
+    "serial_phase_ms": [
+     0.3470000810921192,
+     0.5818000063300133,
+     4.178900038823485,
+     0.20609982311725616
+    ],
+    "serial_gdes": 50.51666576800383,
+    "pipelined_gdes": 51.64623840705713
+   }
+  }
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "device": "NVIDIA GeForce RTX 4090",
+ "arch": "sm_89",
+ "compute_cap": "8.9",
+ "driver": "580.159.03",
+ "sbox_set": "results/cgp_s5s3/assembled.json (3464)",
+ "kernel": "L24_loop8_2st family (Round-1/2 immediate patching, 2-stage Round-15 warp early-exit, Round 16 verified on CPU, 8x hoisted loop over key bits 18/25/38, multi-entry cubin bank)",
+ "method": "scripts/des1_opt_exp.py build --arch {arch}; scripts/des1_opt_bench.py on GPU; scripts/des1_opt_exp.py verify (CPU Round-16 check)",
+ "verify": [
+  {
+   "name": "L24_loop8_2st",
+   "entries": 1,
+   "planted_found": 1,
+   "hits": [
+    [
+     [
+      11988149,
+      12
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b4",
+   "entries": 4,
+   "planted_found": 4,
+   "hits": [
+    [
+     [
+      7967854,
+      17
+     ]
+    ],
+    [
+     [
+      15938053,
+      21
+     ]
+    ],
+    [
+     [
+      6523955,
+      16
+     ]
+    ],
+    [
+     [
+      7550035,
+      15
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b8",
+   "entries": 8,
+   "planted_found": 8,
+   "hits": [
+    [
+     [
+      7417652,
+      28
+     ],
+     [
+      11787928,
+      11
+     ]
+    ],
+    [
+     [
+      6215912,
+      25
+     ]
+    ],
+    [
+     [
+      5123129,
+      11
+     ],
+     [
+      10903520,
+      10
+     ]
+    ],
+    [
+     [
+      12894877,
+      26
+     ]
+    ],
+    [
+     [
+      3078582,
+      30
+     ]
+    ],
+    [
+     [
+      14800916,
+      28
+     ]
+    ],
+    [
+     [
+      6853837,
+      9
+     ]
+    ],
+    [
+     [
+      13310653,
+      12
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b16",
+   "entries": 16,
+   "planted_found": 16,
+   "hits": [
+    [
+     [
+      16404477,
+      20
+     ]
+    ],
+    [
+     [
+      11302714,
+      16
+     ]
+    ],
+    [
+     [
+      4383102,
+      17
+     ]
+    ],
+    [
+     [
+      8570691,
+      13
+     ]
+    ],
+    [
+     [
+      8911876,
+      28
+     ]
+    ],
+    [
+     [
+      5610272,
+      7
+     ],
+     [
+      14718265,
+      14
+     ]
+    ],
+    [
+     [
+      15845414,
+      22
+     ]
+    ],
+    [
+     [
+      3591558,
+      26
+     ]
+    ],
+    [
+     [
+      2582072,
+      3
+     ]
+    ],
+    [
+     [
+      12567597,
+      25
+     ]
+    ],
+    [
+     [
+      14445396,
+      8
+     ]
+    ],
+    [
+     [
+      11652517,
+      3
+     ]
+    ],
+    [
+     [
+      6043395,
+      8
+     ]
+    ],
+    [
+     [
+      12921369,
+      16
+     ]
+    ],
+    [
+     [
+      4072373,
+      4
+     ]
+    ],
+    [
+     [
+      827328,
+      20
+     ]
+    ]
+   ]
+  }
+ ],
+ "verify_cpu_round16": "all planted keys recovered exactly; no spurious Round-15 hits",
+ "bench": [
+  {
+   "name": "L24_loop8_2st",
+   "L": 24,
+   "n_entries": 1,
+   "eff_hot_lop3": 2492.5,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "regs": 168,
+   "spill_store_bytes": 0,
+   "spill_load_bytes": 0,
+   "per_block_sust_gdes": {
+    "64": 261.69,
+    "128": 257.65,
+    "256": 257.13
+   },
+   "best_block": 64,
+   "compute_sust_gdes": 261.69,
+   "serial_gdes": 250.02,
+   "pipelined_gdes": 252.85,
+   "e2e_gdes": 252.85,
+   "full_2p56_days": 3.298,
+   "serial_phase_ms": [
+    0.016,
+    0.024,
+    2.1,
+    0.007
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b4",
+   "L": 24,
+   "n_entries": 4,
+   "eff_hot_lop3": 2492.5,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "regs": 168,
+   "spill_store_bytes": 0,
+   "spill_load_bytes": 0,
+   "per_block_sust_gdes": {
+    "64": 256.2,
+    "128": 255.44,
+    "256": 255.67
+   },
+   "best_block": 64,
+   "compute_sust_gdes": 256.2,
+   "serial_gdes": 251.87,
+   "pipelined_gdes": 251.76,
+   "e2e_gdes": 251.87,
+   "full_2p56_days": 3.311,
+   "serial_phase_ms": [
+    0.027,
+    0.078,
+    8.397,
+    0.024
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b8",
+   "L": 24,
+   "n_entries": 8,
+   "eff_hot_lop3": 2492.5,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "regs": 168,
+   "spill_store_bytes": 0,
+   "spill_load_bytes": 0,
+   "per_block_sust_gdes": {
+    "64": 254.76,
+    "128": 254.69,
+    "256": 255.64
+   },
+   "best_block": 256,
+   "compute_sust_gdes": 255.64,
+   "serial_gdes": 251.71,
+   "pipelined_gdes": 251.83,
+   "e2e_gdes": 251.83,
+   "full_2p56_days": 3.312,
+   "serial_phase_ms": [
+    0.042,
+    0.161,
+    16.816,
+    0.045
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b16",
+   "L": 24,
+   "n_entries": 16,
+   "eff_hot_lop3": 2492.5,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "regs": 168,
+   "spill_store_bytes": 0,
+   "spill_load_bytes": 0,
+   "per_block_sust_gdes": {
+    "64": 254.61,
+    "128": 254.58,
+    "256": 255.21
+   },
+   "best_block": 256,
+   "compute_sust_gdes": 255.21,
+   "serial_gdes": 252.69,
+   "pipelined_gdes": 251.74,
+   "e2e_gdes": 252.69,
+   "full_2p56_days": 3.301,
+   "serial_phase_ms": [
+    0.076,
+    0.322,
+    33.518,
+    0.079
+   ]
+  }
+ ],
+ "clocks_under_load": {
+  "sm_mhz_min_med_max": [
+   2505,
+   2520.0,
+   2670
+  ],
+  "sm_mhz_max_rated": 3105,
+  "power_w_median": 382.1,
+  "power_limit_w": 450.0,
+  "temp_c_min_max": [
+   59,
+   65
+  ],
+  "samples": 126,
+  "clock_event_reason_samples": {
+   "none": 2,
+   "sw_thermal_slowdown": 124
+  }
+ }
+}

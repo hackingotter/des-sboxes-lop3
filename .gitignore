@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Build artifacts
+build/
+*.o
+*.so
+*.cubin
+*.ptx
+*.hsaco
+*.co
+cgp/*.dll
+cgp/*.dylib
+
+# OS / editor
+.DS_Store

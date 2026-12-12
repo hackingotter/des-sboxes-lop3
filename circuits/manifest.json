@@ -1,0 +1,154 @@
+{
+  "sboxes": {
+    "S1": {
+      "file": "s1.jsonl",
+      "count": 117,
+      "pareto_count": 8,
+      "jtr_luts": 23,
+      "jtr_acc_ops": 27,
+      "min_luts": 22,
+      "min_acc_ops": 25,
+      "min_key_ops": 31,
+      "min_peak_live": 11,
+      "min_depth": 5,
+      "by_luts": {
+        "22": 8,
+        "23": 108,
+        "36": 1
+      }
+    },
+    "S2": {
+      "file": "s2.jsonl",
+      "count": 199,
+      "pareto_count": 16,
+      "jtr_luts": 22,
+      "jtr_acc_ops": 26,
+      "min_luts": 18,
+      "min_acc_ops": 21,
+      "min_key_ops": 27,
+      "min_peak_live": 10,
+      "min_depth": 5,
+      "by_luts": {
+        "18": 12,
+        "19": 3,
+        "20": 49,
+        "21": 64,
+        "22": 71
+      }
+    },
+    "S3": {
+      "file": "s3.jsonl",
+      "count": 242,
+      "pareto_count": 24,
+      "jtr_luts": 24,
+      "jtr_acc_ops": 28,
+      "min_luts": 20,
+      "min_acc_ops": 23,
+      "min_key_ops": 29,
+      "min_peak_live": 10,
+      "min_depth": 6,
+      "by_luts": {
+        "20": 32,
+        "21": 16,
+        "22": 68,
+        "23": 44,
+        "24": 82
+      }
+    },
+    "S4": {
+      "file": "s4.jsonl",
+      "count": 403,
+      "pareto_count": 18,
+      "jtr_luts": 17,
+      "jtr_acc_ops": 21,
+      "min_luts": 15,
+      "min_acc_ops": 17,
+      "min_key_ops": 23,
+      "min_peak_live": 8,
+      "min_depth": 5,
+      "by_luts": {
+        "15": 322,
+        "16": 10,
+        "17": 68,
+        "18": 1,
+        "22": 2
+      }
+    },
+    "S5": {
+      "file": "s5.jsonl",
+      "count": 137,
+      "pareto_count": 11,
+      "jtr_luts": 23,
+      "jtr_acc_ops": 27,
+      "min_luts": 21,
+      "min_acc_ops": 24,
+      "min_key_ops": 30,
+      "min_peak_live": 11,
+      "min_depth": 7,
+      "by_luts": {
+        "21": 6,
+        "22": 47,
+        "23": 82,
+        "24": 1,
+        "26": 1
+      }
+    },
+    "S6": {
+      "file": "s6.jsonl",
+      "count": 89,
+      "pareto_count": 9,
+      "jtr_luts": 22,
+      "jtr_acc_ops": 26,
+      "min_luts": 21,
+      "min_acc_ops": 24,
+      "min_key_ops": 30,
+      "min_peak_live": 12,
+      "min_depth": 6,
+      "by_luts": {
+        "21": 3,
+        "22": 84,
+        "23": 1,
+        "24": 1
+      }
+    },
+    "S7": {
+      "file": "s7.jsonl",
+      "count": 123,
+      "pareto_count": 11,
+      "jtr_luts": 23,
+      "jtr_acc_ops": 27,
+      "min_luts": 21,
+      "min_acc_ops": 23,
+      "min_key_ops": 29,
+      "min_peak_live": 12,
+      "min_depth": 6,
+      "by_luts": {
+        "21": 35,
+        "22": 27,
+        "23": 61
+      }
+    },
+    "S8": {
+      "file": "s8.jsonl",
+      "count": 179,
+      "pareto_count": 9,
+      "jtr_luts": 23,
+      "jtr_acc_ops": 27,
+      "min_luts": 18,
+      "min_acc_ops": 21,
+      "min_key_ops": 27,
+      "min_peak_live": 9,
+      "min_depth": 6,
+      "by_luts": {
+        "18": 4,
+        "19": 32,
+        "20": 15,
+        "21": 11,
+        "22": 43,
+        "23": 73,
+        "24": 1
+      }
+    }
+  },
+  "total_circuits": 1489
+}

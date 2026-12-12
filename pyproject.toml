@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "desboxes"
+version = "0.1.0"
+description = "Search for bitsliced DES S-box circuits optimized for NVIDIA LOP3"
+requires-python = ">=3.10"
+dependencies = ["python-sat"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["desboxes*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
