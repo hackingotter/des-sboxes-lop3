@@ -34,7 +34,7 @@ see [`docs/benchmarks/`](../docs/benchmarks/README.md).
 | [`des1_match_2080s/des1_opt_winners_2080s.json`](des1_match_2080s/des1_opt_winners_2080s.json) | Best single-DES kernel configurations from the ablation sweep. |
 | [`des1_match_2080s/des1_bank_sweep_2080s.json`](des1_match_2080s/des1_bank_sweep_2080s.json) | Multi-entry bank size sweep for the in-register match kernel. |
 
-## GPU benchmarks (RTX 4090, RTX 5090)
+## GPU benchmarks (RTX 4090, RTX 5090, RTX PRO 6000)
 
 ### `des1_match_multigpu/` — `L24_loop8_2st` single-DES on Ada and Blackwell ([`docs/benchmarks/hardware_survey.md`](../docs/benchmarks/hardware_survey.md))
 
@@ -48,3 +48,4 @@ days, and clock, power and temperature telemetry.
 | [`des1_match_multigpu/des1_l24_loop8_2st_rtx4090.json`](des1_match_multigpu/des1_l24_loop8_2st_rtx4090.json) | RTX 4090 (`sm_89`): 252.85 GDES/s E2E (3.30 d). Host thermal-limited at a median 2520 MHz. |
 | [`des1_match_multigpu/des1_l24_loop8_2st_rtx4090_run2.json`](des1_match_multigpu/des1_l24_loop8_2st_rtx4090_run2.json) | Second RTX 4090 node, throttled harder (median 2265 MHz): 229.14 GDES/s (3.64 d). |
 | [`des1_match_multigpu/des1_l24_loop8_2st_rtx5090.json`](des1_match_multigpu/des1_l24_loop8_2st_rtx5090.json) | RTX 5090 (`sm_120`): 388.58 GDES/s E2E (2.15 d, `b16`). |
+| [`des1_match_multigpu/des1_l24_loop8_2st_rtxpro6000.json`](des1_match_multigpu/des1_l24_loop8_2st_rtxpro6000.json) | RTX PRO 6000 Blackwell Workstation Edition (`sm_120`): 409.83 GDES/s E2E (2.04 d, `b4`). |

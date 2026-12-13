@@ -1,0 +1,386 @@
+{
+ "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+ "arch": "sm_120",
+ "compute_cap": "12.0",
+ "driver": "580.159.03",
+ "sbox_set": "results/cgp_s5s3/assembled.json (3464)",
+ "kernel": "L24_loop8_2st family (Round-1/2 immediate patching, 2-stage Round-15 warp early-exit, Round 16 verified on CPU, 8x hoisted loop over key bits 18/25/38, multi-entry cubin bank)",
+ "method": "scripts/des1_opt_exp.py build --arch {arch}; scripts/des1_opt_bench.py on GPU; scripts/des1_opt_exp.py verify (CPU Round-16 check)",
+ "verify": [
+  {
+   "name": "L24_loop8_2st",
+   "entries": 1,
+   "planted_found": 1,
+   "hits": [
+    [
+     [
+      11988149,
+      12
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b4",
+   "entries": 4,
+   "planted_found": 4,
+   "hits": [
+    [
+     [
+      7967854,
+      17
+     ]
+    ],
+    [
+     [
+      15938053,
+      21
+     ]
+    ],
+    [
+     [
+      6523955,
+      16
+     ]
+    ],
+    [
+     [
+      7550035,
+      15
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b8",
+   "entries": 8,
+   "planted_found": 8,
+   "hits": [
+    [
+     [
+      7417652,
+      28
+     ],
+     [
+      11787928,
+      11
+     ]
+    ],
+    [
+     [
+      6215912,
+      25
+     ]
+    ],
+    [
+     [
+      5123129,
+      11
+     ],
+     [
+      10903520,
+      10
+     ]
+    ],
+    [
+     [
+      12894877,
+      26
+     ]
+    ],
+    [
+     [
+      3078582,
+      30
+     ]
+    ],
+    [
+     [
+      14800916,
+      28
+     ]
+    ],
+    [
+     [
+      6853837,
+      9
+     ]
+    ],
+    [
+     [
+      13310653,
+      12
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b16",
+   "entries": 16,
+   "planted_found": 16,
+   "hits": [
+    [
+     [
+      16404477,
+      20
+     ]
+    ],
+    [
+     [
+      11302714,
+      16
+     ]
+    ],
+    [
+     [
+      4383102,
+      17
+     ]
+    ],
+    [
+     [
+      8570691,
+      13
+     ]
+    ],
+    [
+     [
+      8911876,
+      28
+     ]
+    ],
+    [
+     [
+      5610272,
+      7
+     ],
+     [
+      14718265,
+      14
+     ]
+    ],
+    [
+     [
+      15845414,
+      22
+     ]
+    ],
+    [
+     [
+      3591558,
+      26
+     ]
+    ],
+    [
+     [
+      2582072,
+      3
+     ]
+    ],
+    [
+     [
+      12567597,
+      25
+     ]
+    ],
+    [
+     [
+      14445396,
+      8
+     ]
+    ],
+    [
+     [
+      11652517,
+      3
+     ]
+    ],
+    [
+     [
+      6043395,
+      8
+     ]
+    ],
+    [
+     [
+      12921369,
+      16
+     ]
+    ],
+    [
+     [
+      4072373,
+      4
+     ]
+    ],
+    [
+     [
+      827328,
+      20
+     ]
+    ]
+   ]
+  }
+ ],
+ "verify_cpu_round16": "all planted keys recovered exactly; no spurious Round-15 hits",
+ "bench": [
+  {
+   "name": "L24_loop8_2st",
+   "L": 24,
+   "n_entries": 1,
+   "eff_hot_lop3": 2492.5,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "regs": 241,
+   "spill_store_bytes": 0,
+   "spill_load_bytes": 0,
+   "per_block_sust_gdes": {
+    "64": 422.08,
+    "128": 419.52,
+    "256": 415.49
+   },
+   "best_block": 64,
+   "compute_sust_gdes": 422.08,
+   "serial_gdes": 398.31,
+   "pipelined_gdes": 403.62,
+   "e2e_gdes": 403.62,
+   "full_2p56_days": 2.066,
+   "serial_phase_ms": [
+    0.019,
+    0.014,
+    1.307,
+    0.008
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b4",
+   "L": 24,
+   "n_entries": 4,
+   "eff_hot_lop3": 2492.5,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "regs": 241,
+   "spill_store_bytes": 0,
+   "spill_load_bytes": 0,
+   "per_block_sust_gdes": {
+    "64": 417.84,
+    "128": 417.31,
+    "256": 413.28
+   },
+   "best_block": 64,
+   "compute_sust_gdes": 417.84,
+   "serial_gdes": 408.07,
+   "pipelined_gdes": 409.83,
+   "e2e_gdes": 409.83,
+   "full_2p56_days": 2.035,
+   "serial_phase_ms": [
+    0.028,
+    0.032,
+    5.189,
+    0.013
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b8",
+   "L": 24,
+   "n_entries": 8,
+   "eff_hot_lop3": 2492.5,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "regs": 241,
+   "spill_store_bytes": 0,
+   "spill_load_bytes": 0,
+   "per_block_sust_gdes": {
+    "64": 414.8,
+    "128": 414.31,
+    "256": 411.04
+   },
+   "best_block": 64,
+   "compute_sust_gdes": 414.8,
+   "serial_gdes": 409.03,
+   "pipelined_gdes": 403.38,
+   "e2e_gdes": 409.03,
+   "full_2p56_days": 2.039,
+   "serial_phase_ms": [
+    0.037,
+    0.059,
+    10.383,
+    0.022
+   ]
+  },
+  {
+   "name": "L24_loop8_2st_b16",
+   "L": 24,
+   "n_entries": 16,
+   "eff_hot_lop3": 2492.5,
+   "gcounts": {
+    "pre": 150,
+    "outer": 0,
+    "body": 2468,
+    "tails": [
+     26,
+     116
+    ]
+   },
+   "regs": 241,
+   "spill_store_bytes": 0,
+   "spill_load_bytes": 0,
+   "per_block_sust_gdes": {
+    "64": 412.91,
+    "128": 412.24,
+    "256": 409.05
+   },
+   "best_block": 64,
+   "compute_sust_gdes": 412.91,
+   "serial_gdes": 402.6,
+   "pipelined_gdes": 408.86,
+   "e2e_gdes": 408.86,
+   "full_2p56_days": 2.04,
+   "serial_phase_ms": [
+    0.096,
+    0.15,
+    20.761,
+    0.328
+   ]
+  }
+ ],
+ "clocks_under_load": {
+  "sm_mhz_min_med_max": [
+   2715,
+   2730,
+   2797
+  ],
+  "sm_mhz_max_rated": 3090,
+  "power_w_median": 600.0,
+  "power_limit_w": 600.0,
+  "temp_c_min_max": [
+   58,
+   82
+  ],
+  "samples": 123,
+  "clock_event_reason_samples": {
+   "none": 123
+  }
+ }
+}
